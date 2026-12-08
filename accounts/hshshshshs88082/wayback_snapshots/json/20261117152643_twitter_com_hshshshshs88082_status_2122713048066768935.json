@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1776553425934909440",
+    "conversation_id": "2117481106002133199",
+    "created_at": "2026-11-17T15:26:43.000Z",
+    "display_text_range": [
+      8,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T16:26:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122713048066768935"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1713614368016084992",
+          "start": 0,
+          "username": "oeoiuv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122713048066768935",
+    "in_reply_to_user_id": "1713614368016084992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117481106002133199",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@oeoiuv 虽然但是眼交不错"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7027,
+        "height": 720,
+        "media_key": "13_2117481036804390912",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117481036804390912/img/I17jUUqWcGmRWtoh.jpg",
+        "public_metrics": {
+          "view_count": 452
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117481036804390912/vid/avc1/360x270/C0E0exMJHTdxVWpu.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117481036804390912/vid/avc1/480x360/Af9a_2oMhpDhHE90.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117481036804390912/vid/avc1/960x720/54-mIjItRZHxOTwm.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117481036804390912/pl/5mbMcgI0qn5WIJgL.m3u8"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1776553425934909440",
+        "conversation_id": "2117481106002133199",
+        "created_at": "2026-11-17T15:26:43.000Z",
+        "display_text_range": [
+          8,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:26:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122713048066768935"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1713614368016084992",
+              "start": 0,
+              "username": "oeoiuv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122713048066768935",
+        "in_reply_to_user_id": "1713614368016084992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117481106002133199",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@oeoiuv 虽然但是眼交不错"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117481036804390912"
+          ]
+        },
+        "author_id": "1713614368016084992",
+        "conversation_id": "2117481106002133199",
+        "created_at": "2026-11-03T04:56:51.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T05:56:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117481106002133199"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TABlVuvwqG",
+              "end": 39,
+              "expanded_url": "https://x.com/oeoiuv/status/2117481106002133199/video/1",
+              "media_key": "13_2117481036804390912",
+              "start": 16,
+              "url": "https://t.co/TABlVuvwqG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117481106002133199",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117481036804390912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1830,
+          "like_count": 33,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "呃呃呃呃呃呃呃啊啊啊啊啊啊啊啊 https://t.co/TABlVuvwqG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-06T10:12:13.000Z",
+        "description": "负能量预警🆘 /泛性恋/有恋人(mi)💘\n🈲私信  私信一律不回\nhttps://t.co/FqZ2dJc0Yk",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/tearsv…",
+                "end": 56,
+                "expanded_url": "https://bsky.app/profile/tearsvow42.bsky.social",
+                "start": 33,
+                "url": "https://t.co/FqZ2dJc0Yk"
+              }
+            ]
+          }
+        },
+        "id": "1776553425934909440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122713048066768935",
+        "name": "别对我这么坏",
+        "pinned_tweet_id": "2045913729502732360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776553425934909440/1793379521",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116213544551362560/4QCqF4a9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 99,
+          "like_count": 784,
+          "listed_count": 0,
+          "media_count": 109,
+          "tweet_count": 1078
+        },
+        "url": "",
+        "username": "hshshshshs88082",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-15T17:54:50.000Z",
+        "description": "=小u/蛆蛆 在家状态 极度恨国者\n欢迎同类互fo呀嘿嘿…ㅇㅁㅇ\n互关找我互动我会特别开心（♡´∀`♡）\n不回复推荐任何药",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/uu77588",
+                "end": 23,
+                "expanded_url": "https://ngl.link/uu77588",
+                "start": 0,
+                "url": "https://t.co/wrFKmPjJxJ"
+              }
+            ]
+          }
+        },
+        "id": "1713614368016084992",
+        "is_identity_verified": false,
+        "location": "✝︎🪦✝︎",
+        "most_recent_tweet_id": "2121174474875928765",
+        "name": "蛆蛆",
+        "pinned_tweet_id": "2116800341736124842",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1713614368016084992/1793149412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120808990766735360/hAbOlfJk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 644,
+          "following_count": 197,
+          "like_count": 8718,
+          "listed_count": 1,
+          "media_count": 293,
+          "tweet_count": 4921
+        },
+        "url": "https://t.co/wrFKmPjJxJ",
+        "username": "oeoiuv",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

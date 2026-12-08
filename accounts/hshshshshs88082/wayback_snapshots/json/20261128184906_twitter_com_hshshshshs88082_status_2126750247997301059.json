@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1776553425934909440",
+    "conversation_id": "2126750247997301059",
+    "created_at": "2026-11-28T18:49:06.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T19:49:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126750247997301059"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2016164479038586887",
+          "start": 3,
+          "username": "imnotTTing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126750247997301059",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 107
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126387529373094257",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @imnotTTing: 后会友期能告诉我的唯一的道理就是走散的朋友真的没必要再和好，这个世界上有太多不一样的人，不会有两个人能够完美契合的，要接受朋友都是阶段性的这个事实，人是会变的，至少在曾经某个时段两个人彼此依偎互相取暖过就足够了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1776553425934909440",
+        "conversation_id": "2126750247997301059",
+        "created_at": "2026-11-28T18:49:06.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T19:49:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126750247997301059"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2016164479038586887",
+              "start": 3,
+              "username": "imnotTTing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126750247997301059",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 107
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126387529373094257",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @imnotTTing: 后会友期能告诉我的唯一的道理就是走散的朋友真的没必要再和好，这个世界上有太多不一样的人，不会有两个人能够完美契合的，要接受朋友都是阶段性的这个事实，人是会变的，至少在曾经某个时段两个人彼此依偎互相取暖过就足够了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2016164479038586887",
+        "conversation_id": "2126387529373094257",
+        "created_at": "2026-11-27T18:47:48.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T19:47:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126387529373094257"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126387529373094257",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 64875,
+          "like_count": 2092,
+          "quote_count": 17,
+          "reply_count": 31,
+          "retweet_count": 107
+        },
+        "reply_settings": "everyone",
+        "text": "后会友期能告诉我的唯一的道理就是走散的朋友真的没必要再和好，这个世界上有太多不一样的人，不会有两个人能够完美契合的，要接受朋友都是阶段性的这个事实，人是会变的，至少在曾经某个时段两个人彼此依偎互相取暖过就足够了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-06T10:12:13.000Z",
+        "description": "负能量预警🆘 /泛性恋/有恋人(mi)💘\n🈲私信  私信一律不回",
+        "id": "1776553425934909440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126750247997301059",
+        "name": "别对我这么坏",
+        "pinned_tweet_id": "2045913729502732360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776553425934909440/1793379521",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116213544551362560/4QCqF4a9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 98,
+          "like_count": 797,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1087
+        },
+        "url": "",
+        "username": "hshshshshs88082",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-27T15:00:59.000Z",
+        "description": "只祈祷不要失去这颗心。",
+        "id": "2016164479038586887",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126742350953332984",
+        "name": "TING×2",
+        "pinned_tweet_id": "2099887875907354924",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016164479038586887/1789267932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096819237868404736/rDA0oE54_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1308,
+          "following_count": 82,
+          "like_count": 2336,
+          "listed_count": 1,
+          "media_count": 227,
+          "tweet_count": 1883
+        },
+        "url": "",
+        "username": "imnotTTing",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

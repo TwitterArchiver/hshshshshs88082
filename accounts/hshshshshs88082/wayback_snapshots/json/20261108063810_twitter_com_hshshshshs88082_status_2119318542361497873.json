@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1776553425934909440",
+    "conversation_id": "2119318542361497873",
+    "created_at": "2026-11-08T06:38:10.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T07:38:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119318542361497873"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2050599095442804736",
+          "start": 3,
+          "username": "zzgrk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119318542361497873",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119140577786949819",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zzgrk: 我不会出轨的，出轨要有两个人爱我，门槛太高了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1776553425934909440",
+        "conversation_id": "2119318542361497873",
+        "created_at": "2026-11-08T06:38:10.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T07:38:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119318542361497873"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2050599095442804736",
+              "start": 3,
+              "username": "zzgrk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119318542361497873",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119140577786949819",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zzgrk: 我不会出轨的，出轨要有两个人爱我，门槛太高了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2050599095442804736",
+        "conversation_id": "2119140577786949819",
+        "created_at": "2026-11-07T18:51:00.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T19:51:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119140577786949819"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119140577786949819",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 7912,
+          "like_count": 209,
+          "quote_count": 2,
+          "reply_count": 15,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "我不会出轨的，出轨要有两个人爱我，门槛太高了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-06T10:12:13.000Z",
+        "description": "负能量预警🆘 /泛性恋/有恋人(mi)💘\n🈲私信  私信一律不回\nhttps://t.co/FqZ2dJc0Yk",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/tearsv…",
+                "end": 56,
+                "expanded_url": "https://bsky.app/profile/tearsvow42.bsky.social",
+                "start": 33,
+                "url": "https://t.co/FqZ2dJc0Yk"
+              }
+            ]
+          }
+        },
+        "id": "1776553425934909440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119318542361497873",
+        "name": "别对我这么坏",
+        "pinned_tweet_id": "2045913729502732360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776553425934909440/1793379521",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116213544551362560/4QCqF4a9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66,
+          "following_count": 97,
+          "like_count": 772,
+          "listed_count": 0,
+          "media_count": 109,
+          "tweet_count": 1065
+        },
+        "url": "",
+        "username": "hshshshshs88082",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-02T15:35:21.000Z",
+        "description": "我爱发啥发啥\n匿名信箱：https://t.co/SmGRUkanPq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/43322491",
+                "end": 35,
+                "expanded_url": "https://ngl.link/43322491",
+                "start": 12,
+                "url": "https://t.co/SmGRUkanPq"
+              }
+            ]
+          }
+        },
+        "id": "2050599095442804736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119312612278333650",
+        "name": "433",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050599095442804736/1779285985",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056407584689819648/JEZLk6pU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 523,
+          "following_count": 90,
+          "like_count": 2789,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 300
+        },
+        "url": "",
+        "username": "zzgrk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1776553425934909440",
+    "conversation_id": "2114247680625172493",
+    "created_at": "2026-10-28T03:49:11.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T04:49:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115289751314186415"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2093324989995081728",
+          "start": 0,
+          "username": "Kontrolle_17"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115289751314186415",
+    "in_reply_to_user_id": "2093324989995081728",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114247680625172493",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kontrolle_17 这篇好好看"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1514,
+        "media_key": "3_2114247668734332928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdRDY4bkAAGv__.jpg",
+        "width": 828
+      },
+      {
+        "height": 1418,
+        "media_key": "3_2114247668738514944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdRDY5bYAASAYY.jpg",
+        "width": 828
+      },
+      {
+        "height": 1457,
+        "media_key": "3_2114247668742639616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdRDY6aUAA2op4.jpg",
+        "width": 828
+      },
+      {
+        "height": 1543,
+        "media_key": "3_2114247668746825728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdRDY7aMAAGUrQ.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1776553425934909440",
+        "conversation_id": "2114247680625172493",
+        "created_at": "2026-10-28T03:49:11.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T04:49:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115289751314186415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2093324989995081728",
+              "start": 0,
+              "username": "Kontrolle_17"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115289751314186415",
+        "in_reply_to_user_id": "2093324989995081728",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114247680625172493",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kontrolle_17 这篇好好看"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114247668734332928",
+            "3_2114247668738514944",
+            "3_2114247668742639616",
+            "3_2114247668746825728"
+          ]
+        },
+        "author_id": "2093324989995081728",
+        "conversation_id": "2114247680625172493",
+        "created_at": "2026-10-25T06:48:22.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T07:48:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114247680625172493"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 138,
+              "start": 133,
+              "tag": "bdsm"
+            },
+            {
+              "end": 143,
+              "start": 139,
+              "tag": "sub"
+            },
+            {
+              "end": 148,
+              "start": 144,
+              "tag": "性幻想"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OkWdxdDqBY",
+              "end": 172,
+              "expanded_url": "https://x.com/Kontrolle_17/status/2114247680625172493/photo/1",
+              "media_key": "3_2114247668734332928",
+              "start": 149,
+              "url": "https://t.co/OkWdxdDqBY"
+            },
+            {
+              "display_url": "pic.x.com/OkWdxdDqBY",
+              "end": 172,
+              "expanded_url": "https://x.com/Kontrolle_17/status/2114247680625172493/photo/1",
+              "media_key": "3_2114247668738514944",
+              "start": 149,
+              "url": "https://t.co/OkWdxdDqBY"
+            },
+            {
+              "display_url": "pic.x.com/OkWdxdDqBY",
+              "end": 172,
+              "expanded_url": "https://x.com/Kontrolle_17/status/2114247680625172493/photo/1",
+              "media_key": "3_2114247668742639616",
+              "start": 149,
+              "url": "https://t.co/OkWdxdDqBY"
+            },
+            {
+              "display_url": "pic.x.com/OkWdxdDqBY",
+              "end": 172,
+              "expanded_url": "https://x.com/Kontrolle_17/status/2114247680625172493/photo/1",
+              "media_key": "3_2114247668746825728",
+              "start": 149,
+              "url": "https://t.co/OkWdxdDqBY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114247680625172493",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114247668734332928"
+          },
+          {
+            "media_key": "3_2114247668738514944"
+          },
+          {
+            "media_key": "3_2114247668742639616"
+          },
+          {
+            "media_key": "3_2114247668746825728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 10023,
+          "like_count": 186,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "事后主人先简单收拾了一下然后就抱着小狗去清洗了，小狗已经爽懵了脑子昏昏的主人说抬手就抬手闭眼就闭眼，主人摸摸小狗说亲亲，小狗愣了一下清醒了一点怨念的看着主人，主人笑了一下亲了上来，洗澡的水热热的主人帮忙洗澡的手热热的，好吧原谅主人了就是再也不想看到这件衣服了OxO\n#bdsm #sub #性幻想 https://t.co/OkWdxdDqBY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-06T10:12:13.000Z",
+        "description": "吵吵的小女孩 。负能量预警🆘 /泛性恋\n🈲私信 私信一律不回\nhttps://t.co/FqZ2dJc0Yk，推特或者🦋找我玩都可以的。血图小号@tearsvow526741。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 87,
+                "start": 72,
+                "username": "tearsvow526741"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/tearsv…",
+                "end": 54,
+                "expanded_url": "https://bsky.app/profile/tearsvow42.bsky.social",
+                "start": 31,
+                "url": "https://t.co/FqZ2dJc0Yk"
+              }
+            ]
+          }
+        },
+        "id": "1776553425934909440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115289751314186415",
+        "name": "别对我这么坏",
+        "pinned_tweet_id": "2045913729502732360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776553425934909440/1785252133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114950136959045632/LDqLn9ue_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 99,
+          "like_count": 743,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1035
+        },
+        "url": "",
+        "username": "hshshshshs88082",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-28T13:16:32.000Z",
+        "description": "OxO喜欢zzzzzzz",
+        "id": "2093324989995081728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115262950349189395",
+        "name": "𝑷𝒖𝒑𝒑𝒚𝑳𝒐𝒗𝒆",
+        "pinned_tweet_id": "2111040947366883689",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093324989995081728/1791261072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095044699774234624/OURcSl9e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2734,
+          "following_count": 0,
+          "like_count": 840,
+          "listed_count": 2,
+          "media_count": 32,
+          "tweet_count": 885
+        },
+        "url": "",
+        "username": "Kontrolle_17",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

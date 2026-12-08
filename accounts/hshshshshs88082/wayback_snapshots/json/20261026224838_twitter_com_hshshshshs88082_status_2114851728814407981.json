@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1776553425934909440",
+    "conversation_id": "2114701134552244404",
+    "created_at": "2026-10-26T22:48:38.000Z",
+    "display_text_range": [
+      34,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T23:48:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114851728814407981"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1611427229195505684",
+          "start": 0,
+          "username": "5xrw011zb26GBa1"
+        },
+        {
+          "end": 33,
+          "id": "1968997189083967488",
+          "start": 17,
+          "username": "JosephineM74019"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114851728814407981",
+    "in_reply_to_user_id": "1611427229195505684",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114752114316505488",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@5xrw011zb26GBa1 @JosephineM74019 我肯定你们的霸之意志了。贴主都已经17岁了，完全就是小屁孩在示威。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1776553425934909440",
+        "conversation_id": "2114701134552244404",
+        "created_at": "2026-10-26T22:48:38.000Z",
+        "display_text_range": [
+          34,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T23:48:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114851728814407981"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1611427229195505684",
+              "start": 0,
+              "username": "5xrw011zb26GBa1"
+            },
+            {
+              "end": 33,
+              "id": "1968997189083967488",
+              "start": 17,
+              "username": "JosephineM74019"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114851728814407981",
+        "in_reply_to_user_id": "1611427229195505684",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114752114316505488",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@5xrw011zb26GBa1 @JosephineM74019 我肯定你们的霸之意志了。贴主都已经17岁了，完全就是小屁孩在示威。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1611427229195505684",
+        "conversation_id": "2114701134552244404",
+        "created_at": "2026-10-26T16:12:48.000Z",
+        "display_text_range": [
+          17,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T17:12:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114752114316505488"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1968997189083967488",
+              "start": 0,
+              "username": "JosephineM74019"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114752114316505488",
+        "in_reply_to_user_id": "1968997189083967488",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 302,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114701134552244404",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JosephineM74019 我操，还有这种传统式的霸凌"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-06T10:12:13.000Z",
+        "description": "吵吵的小女孩 。负能量预警🆘 /泛性恋\n🈲私信 私信一律不回\nhttps://t.co/FqZ2dJc0Yk，推特或者🦋找我玩都可以的。血图小号@tearsvow526741。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 87,
+                "start": 72,
+                "username": "tearsvow526741"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/tearsv…",
+                "end": 54,
+                "expanded_url": "https://bsky.app/profile/tearsvow42.bsky.social",
+                "start": 31,
+                "url": "https://t.co/FqZ2dJc0Yk"
+              }
+            ]
+          }
+        },
+        "id": "1776553425934909440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114851728814407981",
+        "name": "别对我这么坏",
+        "pinned_tweet_id": "2045913729502732360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776553425934909440/1785252133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082119655372754944/UdIt5Uif_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 100,
+          "like_count": 725,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1030
+        },
+        "url": "",
+        "username": "hshshshshs88082",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-06T18:24:09.000Z",
+        "description": "我愿奉上所有的真心， 只为得到最真挚的缪斯。",
+        "id": "1611427229195505684",
+        "is_identity_verified": false,
+        "location": "幸福的月光下   🚪288/520/1314",
+        "most_recent_tweet_id": "2114824107413864957",
+        "name": "白疥世旯",
+        "pinned_tweet_id": "2107829616555573399",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1611427229195505684/1742562900",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1903072855190896640/Lafuz7at_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10016,
+          "following_count": 60,
+          "like_count": 15718,
+          "listed_count": 27,
+          "media_count": 91,
+          "tweet_count": 17153
+        },
+        "url": "",
+        "username": "5xrw011zb26GBa1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-19T11:15:45.000Z",
+        "description": "不要因为怕冷就回到着火的房子",
+        "id": "1968997189083967488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114839210465333249",
+        "name": "临",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1968997189083967488/1791955744",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110241285667995648/k3Ay643h_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 42,
+          "following_count": 28,
+          "like_count": 39,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 222
+        },
+        "url": "",
+        "username": "JosephineM74019",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

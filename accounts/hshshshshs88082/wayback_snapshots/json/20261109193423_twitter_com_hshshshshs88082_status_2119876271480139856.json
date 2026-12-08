@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1776553425934909440",
+    "conversation_id": "2119421846819102900",
+    "created_at": "2026-11-09T19:34:23.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T20:34:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119876271480139856"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1899078416294715392",
+          "start": 0,
+          "username": "cry4me_1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119876271480139856",
+    "in_reply_to_user_id": "1899078416294715392",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119421846819102900",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cry4me_1 超漂亮！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2119421826975895552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmy7CYbkAAlefa.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1776553425934909440",
+        "conversation_id": "2119421846819102900",
+        "created_at": "2026-11-09T19:34:23.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T20:34:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119876271480139856"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1899078416294715392",
+              "start": 0,
+              "username": "cry4me_1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119876271480139856",
+        "in_reply_to_user_id": "1899078416294715392",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119421846819102900",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cry4me_1 超漂亮！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119421826975895552"
+          ]
+        },
+        "author_id": "1899078416294715392",
+        "conversation_id": "2119421846819102900",
+        "created_at": "2026-11-08T13:28:39.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T14:28:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119421846819102900"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 3,
+              "tag": "sfxmakeup"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Gu6WHqvgDl",
+              "end": 37,
+              "expanded_url": "https://x.com/cry4me_1/status/2119421846819102900/photo/1",
+              "media_key": "3_2119421826975895552",
+              "start": 14,
+              "url": "https://t.co/Gu6WHqvgDl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119421846819102900",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119421826975895552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 319,
+          "impression_count": 19153,
+          "like_count": 5366,
+          "quote_count": 2,
+          "reply_count": 11,
+          "retweet_count": 634
+        },
+        "reply_settings": "everyone",
+        "text": "混乱 #sfxmakeup https://t.co/Gu6WHqvgDl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-06T10:12:13.000Z",
+        "description": "负能量预警🆘 /泛性恋/有恋人(mi)💘\n🈲私信  私信一律不回\nhttps://t.co/FqZ2dJc0Yk",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/tearsv…",
+                "end": 56,
+                "expanded_url": "https://bsky.app/profile/tearsvow42.bsky.social",
+                "start": 33,
+                "url": "https://t.co/FqZ2dJc0Yk"
+              }
+            ]
+          }
+        },
+        "id": "1776553425934909440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119876271480139856",
+        "name": "别对我这么坏",
+        "pinned_tweet_id": "2045913729502732360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776553425934909440/1793379521",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116213544551362560/4QCqF4a9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 68,
+          "following_count": 98,
+          "like_count": 776,
+          "listed_count": 0,
+          "media_count": 109,
+          "tweet_count": 1070
+        },
+        "url": "",
+        "username": "hshshshshs88082",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-10T12:42:42.000Z",
+        "description": "May I keep you warm?",
+        "id": "1899078416294715392",
+        "is_identity_verified": false,
+        "location": "梦",
+        "most_recent_tweet_id": "2119869983639617667",
+        "name": "blueblue",
+        "pinned_tweet_id": "2117246517207761231",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1899078416294715392/1772725314",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118743058959458304/uRA1okp3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 129,
+          "following_count": 158,
+          "like_count": 782,
+          "listed_count": 1,
+          "media_count": 35,
+          "tweet_count": 296
+        },
+        "url": "",
+        "username": "cry4me_1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1776553425934909440",
+    "conversation_id": "2127829915655622814",
+    "created_at": "2026-12-01T18:19:19.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T19:19:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127829915655622814"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1972097139896684544",
+          "start": 3,
+          "username": "ovo000h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127829915655622814",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4683
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127493222062784628",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ovo000h: 我是真的想和小时候的自己道歉，对不起，这么多年都哄骗你活下来，你也以为长大了就会幸福吧。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1776553425934909440",
+        "conversation_id": "2127829915655622814",
+        "created_at": "2026-12-01T18:19:19.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T19:19:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127829915655622814"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1972097139896684544",
+              "start": 3,
+              "username": "ovo000h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127829915655622814",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4683
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127493222062784628",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ovo000h: 我是真的想和小时候的自己道歉，对不起，这么多年都哄骗你活下来，你也以为长大了就会幸福吧。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1972097139896684544",
+        "conversation_id": "2127493222062784628",
+        "created_at": "2026-11-30T20:01:25.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T21:01:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127493222062784628"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127493222062784628",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1153,
+          "impression_count": 396388,
+          "like_count": 20335,
+          "quote_count": 169,
+          "reply_count": 78,
+          "retweet_count": 4683
+        },
+        "reply_settings": "everyone",
+        "text": "我是真的想和小时候的自己道歉，对不起，这么多年都哄骗你活下来，你也以为长大了就会幸福吧。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-06T10:12:13.000Z",
+        "description": "负能量预警🆘 /泛性恋/有恋人(mi)💘\n🈲私信  私信一律不回",
+        "id": "1776553425934909440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127829915655622814",
+        "name": "别对我这么坏",
+        "pinned_tweet_id": "2045913729502732360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776553425934909440/1793379521",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116213544551362560/4QCqF4a9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 98,
+          "like_count": 798,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1096
+        },
+        "url": "",
+        "username": "hshshshshs88082",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-28T00:33:09.000Z",
+        "description": "很文明。除非我先被罵。\n私信找我玩呀。",
+        "id": "1972097139896684544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127815775172067641",
+        "name": "社交孤儿",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113107687928123392/2ZHKUqSE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5044,
+          "following_count": 3,
+          "like_count": 594,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 368
+        },
+        "url": "",
+        "username": "ovo000h",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

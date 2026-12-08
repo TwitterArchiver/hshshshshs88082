@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109969691339010048"
+      ],
+      "media_source_tweet_id": [
+        "2109969703838101775"
+      ]
+    },
+    "author_id": "1776553425934909440",
+    "conversation_id": "2110142404057759801",
+    "created_at": "2026-10-13T22:55:28.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T23:55:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110142404057759801"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1881606135566012416",
+          "start": 3,
+          "username": "nujiusama"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/B7QLEjT4rf",
+          "end": 130,
+          "expanded_url": "https://x.com/nujiusama/status/2109969703838101775/photo/1",
+          "media_key": "3_2109969691339010048",
+          "start": 107,
+          "url": "https://t.co/B7QLEjT4rf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110142404057759801",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109969691339010048"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109969703838101775",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nujiusama: 我这每天就是这么呆萌呀，在家里睡醒找手机玩累直接睡，一天到晚饭不吃房间不出就是一直玩然后我这个作息也是全世界来了一遍了呀，我就上课不是发呆就是睡觉，我每天就这么像个弱智脑残一样混日子 https://t.co/B7QLEjT4rf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1180,
+        "media_key": "3_2109969691339010048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUgeQVMaMAAkk2Z.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109969691339010048"
+          ],
+          "media_source_tweet_id": [
+            "2109969703838101775"
+          ]
+        },
+        "author_id": "1776553425934909440",
+        "conversation_id": "2110142404057759801",
+        "created_at": "2026-10-13T22:55:28.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T23:55:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110142404057759801"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1881606135566012416",
+              "start": 3,
+              "username": "nujiusama"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/B7QLEjT4rf",
+              "end": 130,
+              "expanded_url": "https://x.com/nujiusama/status/2109969703838101775/photo/1",
+              "media_key": "3_2109969691339010048",
+              "start": 107,
+              "url": "https://t.co/B7QLEjT4rf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110142404057759801",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109969691339010048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109969703838101775",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nujiusama: 我这每天就是这么呆萌呀，在家里睡醒找手机玩累直接睡，一天到晚饭不吃房间不出就是一直玩然后我这个作息也是全世界来了一遍了呀，我就上课不是发呆就是睡觉，我每天就这么像个弱智脑残一样混日子 https://t.co/B7QLEjT4rf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109969691339010048"
+          ]
+        },
+        "author_id": "1881606135566012416",
+        "conversation_id": "2109969703838101775",
+        "created_at": "2026-10-13T11:29:13.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T12:29:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109969703838101775"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/B7QLEjT4rf",
+              "end": 115,
+              "expanded_url": "https://x.com/nujiusama/status/2109969703838101775/photo/1",
+              "media_key": "3_2109969691339010048",
+              "start": 92,
+              "url": "https://t.co/B7QLEjT4rf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109969703838101775",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109969691339010048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 400,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我这每天就是这么呆萌呀，在家里睡醒找手机玩累直接睡，一天到晚饭不吃房间不出就是一直玩然后我这个作息也是全世界来了一遍了呀，我就上课不是发呆就是睡觉，我每天就这么像个弱智脑残一样混日子 https://t.co/B7QLEjT4rf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-06T10:12:13.000Z",
+        "description": "吵吵的小女孩 。负能量预警🆘 /泛性恋\n🈲私信 私信一律不回\nhttps://t.co/FqZ2dJc0Yk，推特或者🦋找我玩都可以的。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/tearsv…",
+                "end": 54,
+                "expanded_url": "https://bsky.app/profile/tearsvow42.bsky.social",
+                "start": 31,
+                "url": "https://t.co/FqZ2dJc0Yk"
+              }
+            ]
+          }
+        },
+        "id": "1776553425934909440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110142404057759801",
+        "name": "别对我这么坏",
+        "pinned_tweet_id": "2045913729502732360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776553425934909440/1785252133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082119655372754944/UdIt5Uif_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 93,
+          "like_count": 656,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 994
+        },
+        "url": "",
+        "username": "hshshshshs88082",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-21T07:34:04.000Z",
+        "description": "你妈了个血逼我好想死来个人把我杀了吧\n男/10/抑郁/原生家庭/自伤/负能/二次元/雷见证\n求求你们和我多多扩列好不好🌹\n然后就是你们可以叫我怒九呀嗯对。\n以及这个号本来就是我用来瞎发些负能内容的号，本人玻璃心看见不喜欢的评论会屏蔽",
+        "id": "1881606135566012416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110135990962856391",
+        "name": "弱智脑残精神病哈哈哈",
+        "pinned_tweet_id": "2109301029594689808",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881606135566012416/1790605927",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104579890712641536/-Lxa6ETA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 142,
+          "following_count": 246,
+          "like_count": 1823,
+          "listed_count": 1,
+          "media_count": 32,
+          "tweet_count": 291
+        },
+        "url": "",
+        "username": "nujiusama",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

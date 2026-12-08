@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1776553425934909440",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Society",
+          "id": "847896364256067584",
+          "name": "Society"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Marriage",
+          "id": "847896538105782272",
+          "name": "Marriage"
+        }
+      }
+    ],
+    "conversation_id": "2114386875981189457",
+    "created_at": "2026-10-25T16:01:29.000Z",
+    "display_text_range": [
+      0,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T17:01:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114386875981189457"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2112271813170626560",
+          "start": 3,
+          "username": "o_410yui_i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114386875981189457",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 378
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113994852757369204",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @o_410yui_i: 分手的話就切掉你左手無名指讓你永遠不能和別人結婚哦\n出軌的話就給你閹割 和別人說話的話就監禁吧 敢背叛我的話就一起去死吧 總之背叛是不允許的 去死吧 殺了你殺了你殺了你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1776553425934909440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Society",
+              "id": "847896364256067584",
+              "name": "Society"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Marriage",
+              "id": "847896538105782272",
+              "name": "Marriage"
+            }
+          }
+        ],
+        "conversation_id": "2114386875981189457",
+        "created_at": "2026-10-25T16:01:29.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T17:01:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114386875981189457"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2112271813170626560",
+              "start": 3,
+              "username": "o_410yui_i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114386875981189457",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 378
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113994852757369204",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @o_410yui_i: 分手的話就切掉你左手無名指讓你永遠不能和別人結婚哦\n出軌的話就給你閹割 和別人說話的話就監禁吧 敢背叛我的話就一起去死吧 總之背叛是不允許的 去死吧 殺了你殺了你殺了你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112271813170626560",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Society",
+              "id": "847896364256067584",
+              "name": "Society"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Marriage",
+              "id": "847896538105782272",
+              "name": "Marriage"
+            }
+          }
+        ],
+        "conversation_id": "2113994852757369204",
+        "created_at": "2026-10-24T14:03:43.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T15:03:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113994852757369204"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113994852757369204",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 269,
+          "impression_count": 32457,
+          "like_count": 1670,
+          "quote_count": 47,
+          "reply_count": 23,
+          "retweet_count": 378
+        },
+        "reply_settings": "everyone",
+        "text": "分手的話就切掉你左手無名指讓你永遠不能和別人結婚哦\n出軌的話就給你閹割 和別人說話的話就監禁吧 敢背叛我的話就一起去死吧 總之背叛是不允許的 去死吧 殺了你殺了你殺了你"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-06T10:12:13.000Z",
+        "description": "吵吵的小女孩 。负能量预警🆘 /泛性恋\n🈲私信 私信一律不回\nhttps://t.co/FqZ2dJc0Yk，推特或者🦋找我玩都可以的。血图小号@tearsvow526741。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 87,
+                "start": 72,
+                "username": "tearsvow526741"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/tearsv…",
+                "end": 54,
+                "expanded_url": "https://bsky.app/profile/tearsvow42.bsky.social",
+                "start": 31,
+                "url": "https://t.co/FqZ2dJc0Yk"
+              }
+            ]
+          }
+        },
+        "id": "1776553425934909440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114386875981189457",
+        "name": "别对我这么坏",
+        "pinned_tweet_id": "2045913729502732360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776553425934909440/1785252133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082119655372754944/UdIt5Uif_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 95,
+          "like_count": 714,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1026
+        },
+        "url": "",
+        "username": "hshshshshs88082",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-19T19:56:59.000Z",
+        "description": "イラスト置き場 🎀 ｜10 世代｜♀｜🙆‍♀️D｜不登校｜躁鬱｜DM○｜男❌\n\n ❥鍵垢@0_ANGELdie_x\n  ❥依頼受付中～mihuashi蓝瘦香菇kiR",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 44,
+                "username": "0_ANGELdie_x"
+              }
+            ]
+          }
+        },
+        "id": "2112271813170626560",
+        "is_identity_verified": false,
+        "location": "FF愛してる",
+        "most_recent_tweet_id": "2114384805299356002",
+        "name": "てんし",
+        "pinned_tweet_id": "2113500296060313690",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112271813170626560/1792851904",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114000212390027265/wKfJsT45_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 91,
+          "like_count": 280,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 66
+        },
+        "url": "",
+        "username": "o_410yui_i",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1776553425934909440",
+    "conversation_id": "2115829933260071059",
+    "created_at": "2026-10-29T15:35:40.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T16:35:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115829933260071059"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1947259806009659392",
+          "start": 3,
+          "username": "4evertoyou_112"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115829933260071059",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 70
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115649330841268719",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @4evertoyou_112: 我就是那种在网上和别人仅仅是聊了几句就会有感情的傻逼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1776553425934909440",
+        "conversation_id": "2115829933260071059",
+        "created_at": "2026-10-29T15:35:40.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T16:35:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115829933260071059"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1947259806009659392",
+              "start": 3,
+              "username": "4evertoyou_112"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115829933260071059",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 70
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115649330841268719",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @4evertoyou_112: 我就是那种在网上和别人仅仅是聊了几句就会有感情的傻逼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1947259806009659392",
+        "conversation_id": "2115649330841268719",
+        "created_at": "2026-10-29T03:38:01.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T04:38:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115649330841268719"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115649330841268719",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 12944,
+          "like_count": 398,
+          "quote_count": 16,
+          "reply_count": 84,
+          "retweet_count": 70
+        },
+        "reply_settings": "everyone",
+        "text": "我就是那种在网上和别人仅仅是聊了几句就会有感情的傻逼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-06T10:12:13.000Z",
+        "description": "吵吵的小女孩 。负能量预警🆘 /泛性恋\n🈲私信 私信一律不回\nhttps://t.co/FqZ2dJc0Yk，推特或者🦋找我玩都可以的。血图小号@tearsvow526741。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 87,
+                "start": 72,
+                "username": "tearsvow526741"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/tearsv…",
+                "end": 54,
+                "expanded_url": "https://bsky.app/profile/tearsvow42.bsky.social",
+                "start": 31,
+                "url": "https://t.co/FqZ2dJc0Yk"
+              }
+            ]
+          }
+        },
+        "id": "1776553425934909440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115829933260071059",
+        "name": "别对我这么坏",
+        "pinned_tweet_id": "2045913729502732360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776553425934909440/1785252133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114950136959045632/LDqLn9ue_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 67,
+          "following_count": 98,
+          "like_count": 762,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1042
+        },
+        "url": "",
+        "username": "hshshshshs88082",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-21T11:38:25.000Z",
+        "description": "温良女子 是个好人 智力低素质低喜欢发牢骚 \n精力低不闲聊 13.14即可倾听你的少女少男心事。\n谢谢你们关心我 祝你们天使好心人都善人有善报呀\n我是一个网蛆，我没人陪，我是一个网蛆，我没人倾诉，我是一个网蛆，我没人关心，我是一个网蛆，我没人在乎",
+        "id": "1947259806009659392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115814587312566335",
+        "name": "4evertoyou_112",
+        "pinned_tweet_id": "2113318479705071663",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947259806009659392/1792044180",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112239273596325888/X2AZcQ-t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 16,
+          "like_count": 1809,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 948
+        },
+        "url": "",
+        "username": "4evertoyou_112",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

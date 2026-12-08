@@ -1,0 +1,179 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110144538853699584"
+      ]
+    },
+    "author_id": "1776553425934909440",
+    "conversation_id": "2110144546629959915",
+    "created_at": "2026-10-13T23:03:59.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T00:03:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110144546629959915"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/acION6JmQd",
+          "end": 42,
+          "expanded_url": "https://x.com/hshshshshs88082/status/2110144546629959915/photo/1",
+          "media_key": "3_2110144538853699584",
+          "start": 19,
+          "url": "https://t.co/acION6JmQd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110144546629959915",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110144538853699584"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "入选福不黑排行榜了，要恭喜我一下吗? https://t.co/acION6JmQd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2110144538853699584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUi9Ry8a8AAnQD7.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110144538853699584"
+          ]
+        },
+        "author_id": "1776553425934909440",
+        "conversation_id": "2110144546629959915",
+        "created_at": "2026-10-13T23:03:59.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T00:03:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110144546629959915"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/acION6JmQd",
+              "end": 42,
+              "expanded_url": "https://x.com/hshshshshs88082/status/2110144546629959915/photo/1",
+              "media_key": "3_2110144538853699584",
+              "start": 19,
+              "url": "https://t.co/acION6JmQd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110144546629959915",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110144538853699584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "入选福不黑排行榜了，要恭喜我一下吗? https://t.co/acION6JmQd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-06T10:12:13.000Z",
+        "description": "吵吵的小女孩 。负能量预警🆘 /泛性恋\n🈲私信 私信一律不回\nhttps://t.co/FqZ2dJc0Yk，推特或者🦋找我玩都可以的。血图小号@tearsvow526741。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 87,
+                "start": 72,
+                "username": "tearsvow526741"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/tearsv…",
+                "end": 54,
+                "expanded_url": "https://bsky.app/profile/tearsvow42.bsky.social",
+                "start": 31,
+                "url": "https://t.co/FqZ2dJc0Yk"
+              }
+            ]
+          }
+        },
+        "id": "1776553425934909440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110144546629959915",
+        "name": "别对我这么坏",
+        "pinned_tweet_id": "2045913729502732360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776553425934909440/1785252133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082119655372754944/UdIt5Uif_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 93,
+          "like_count": 657,
+          "listed_count": 0,
+          "media_count": 104,
+          "tweet_count": 995
+        },
+        "url": "",
+        "username": "hshshshshs88082",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
